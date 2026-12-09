@@ -187,7 +187,6 @@
 ## Automotive
 
 **[RAMN](https://github.com/ToyotaInfoTech/RAMN)** — Resistant Automotive Miniature Network, a miniature CAN and CAN-FD testbed. [Electronic Cats fork](https://github.com/ElectronicCats/RAMN).
-
 ## Cellular
 
 **[LTESniffer](https://github.com/SysSec-KAIST/LTESniffer)** — Open-source LTE downlink and uplink eavesdropper, SDR-backed. [Electronic Cats fork](https://github.com/ElectronicCats/LTESniffer).
