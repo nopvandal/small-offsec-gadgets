@@ -12,6 +12,8 @@ Use these tools only on systems, devices, and networks you own or have permissio
 
 **[GhostESP](https://github.com/GhostESP-Revival/GhostESP)** — ESP-IDF-based firmware covering WiFi, BLE, NFC, IR, SubGHz, BadUSB, plus 5 GHz and 802.15.4/Zigbee on the C5, and W5500 Ethernet tools (port and ARP scan, ARP poisoning, MITM, credential capture). Live Wireshark streaming and on-device PCAP, hc22000 and WiGLE conversion. GPL-3.0. [Docs](https://ghostesp.net).
 
+**[GhostTap](https://github.com/darkLabz001/ghosttap)** — Firmware for the Waveshare ESP32-C5-LCD-1.47 with an on-device single-button UI and a USB host TUI. Dual-band WiFi scanning, handshake/PMKID capture, deauth, evil portal and Karma SSID harvesting, plus BLE scan, spam and HID keyboard, tracker detection, 802.15.4 sniffing and a passive deauth alarm. Spoofed-source frame injection requires patching ESP-IDF's `libnet80211.a`. No license file.
+
 **[ESP32-DIV](https://github.com/cifertech/ESP32-DIV)** — WiFi, BLE, SubGHz, RF on the Cheap Yellow Display. MIT.
 
 **[HaleHound-CYD](https://github.com/JesseCHale/HaleHound-CYD)** — KeeLoq decoding and BLE GATT resolution. Proprietary binaries.
