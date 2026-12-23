@@ -138,9 +138,21 @@ Use these tools only on systems, devices, and networks you own or have permissio
 
 **[Bjorn-V3](https://github.com/Gixar/Bjorn-V3)** — Bjorn fork supporting offline BLE reconnaissance, an 802.11 survey and handshake capture on a second radio while attempting network reconnection. RustScan with nmap fallback, parallel scanning, HTTP fingerprinting, templated web checks, SNMP enumeration, offline CVE matching, a shared credential pool across hosts, Telegram and SMTP reporting, and a FastAPI dashboard. On-device planner scores actions by success and duration.
 
-**[Ragnar_Bjorn](https://github.com/HonestLocksmith/Ragnar_Bjorn)** — Fork adding hardware-bound auth with database encryption at rest, a PiSugar button to swap between Ragnar and Pwnagotchi modes, and a kill-switch endpoint that wipes all data.
+**[Heimdall](https://github.com/SneezeGUI/Heimdall)** — Ragnar-derived scanner adding scoped CVE verification through proof-of-concept probes and Nuclei, a JSONL audit ledger, AI-ranked credential attempts, and Pushover, ntfy and webhook alerts. The exploit engine is off by default. Pi with 2.13" e-Paper; 4 GB+ RAM recommended for the scanner role. Non-commercial terms.
 
-**[Runar](https://github.com/Morrolan/Runar)** — Ragnar fork for 64-bit Raspberry Pi OS Trixie.
+**[nrojB](https://github.com/Smilez1985/nrojB)** — Bjorn-derived vulnerability scanner for your own network, with brute force and file stealing off by default. Non-invasive SMB, TLS, DNS, SSH, SNMP and MQTT checks, findings classed as confirmed, conditional or unchecked, and fix recommendations. Pi with 2.13" e-Paper. MIT.
+
+**[OdinEye](https://github.com/NorfolkHacker/OdinEye)** — Ragnar fork for the Steam Deck OLED on SteamOS. Runs Ragnar and Pwnagotchi in Podman containers with a gamepad UI, emergency stop, and a scope lock that pauses Ragnar outside listed networks. Pwnagotchi needs a USB adapter with monitor mode.
+
+**[ragnar-cyberdeck](https://github.com/DezusAZ/ragnar-cyberdeck)** — Wrapper that runs unmodified upstream Ragnar on the Hackberry Pi CM5, with an isolated virtualenv, a 720×720 touch dashboard and a keyboard-driven control panel.
+
+**[Ragnar-PhotoPainter](https://github.com/valleytechsolutions/Ragnar-PhotoPainter)** — Ragnar fork for the Waveshare RPi Zero PhotoPainter's 7.3" six-colour e-Paper panel, with a script to build an SD-card image. Tested by its author only on a simulated board, not physical hardware.
+
+**[Ragnar (guitarbeat fork)](https://github.com/guitarbeat/Ragnar)** — Adds resumable, rate-limited credential attempts with lockout protection, USB host OS detection for DuckyScript payloads, and a portrait TFT dashboard.
+
+**[Ragnar (CaptainOops fork)](https://github.com/CaptainOops/Ragnar)** — Adds a dashboard toolkit with Shodan lookups, Responder, packet capture and replay, a low-interaction HTTP/SSH/FTP honeypot, and IP camera discovery.
+
+**[PenDonn](https://github.com/jobsdonn/PenDonn)** — Headless WiFi-to-LAN pentest tool. Captures handshakes and PMKIDs from allowlisted SSIDs, cracks them with cowpatty, aircrack-ng or John the Ripper, then joins the network for nmap and plugin-based enumeration. Web UI and ntfy alerts. Pi 4 or 5 with two external adapters supporting monitor mode and injection.
 
 **[OptarisDefense](https://github.com/ossiemarks/optaris-defense)** — Ragnar fork supporting e-Paper, headless server and Pineapple Pager deployments.
 
